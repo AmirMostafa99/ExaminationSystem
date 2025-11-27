@@ -1,0 +1,14 @@
+﻿using ExaminationSystem.Models;
+
+namespace ExaminationSystem.Repositories.Abstract
+{
+    public interface ICourseRepository
+    {
+        Task<IEnumerable<Course>> GetAll();
+        Task<Course?> GetByID(int id);
+        Task<Course?> GetByIDWithTracking(int id);
+        Task Add(Course course);
+        Task Update(Course course);
+        Task Delete(int id);
+    }
+}

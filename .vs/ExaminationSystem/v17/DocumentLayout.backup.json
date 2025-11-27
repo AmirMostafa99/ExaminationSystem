@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\viewmodels\\responseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\viewmodels\\responseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\models\\enums\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\models\\enums\\errorcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\services\\implementation\\instructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\services\\implementation\\instructorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\dtos\\instructordtos\\instructorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\dtos\\instructordtos\\instructorprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\services\\implementation\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\services\\implementation\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\repositories\\implementation\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\repositories\\implementation\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\dtos\\coursedtos\\courseprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\dtos\\coursedtos\\courseprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\dtos\\coursedtos\\coursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\dtos\\coursedtos\\coursereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\viewmodels\\course\\coursereadvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\viewmodels\\course\\coursereadvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|d:\\intensive code camps _icc _iti\\advanced c#\\day2\\examinationsystem_demo\\examinationsystem\\dtos\\instructordtos\\instructorreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D04C84A4-608F-423A-ACFD-C9035F670915}|ExaminationSystem\\ExaminationSystem.csproj|solutionrelative:examinationsystem\\dtos\\instructordtos\\instructorreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorCode.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Models\\Enums\\ErrorCode.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Models\\Enums\\ErrorCode.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Models\\Enums\\ErrorCode.cs",
+              "RelativeToolTip": "ExaminationSystem\\Models\\Enums\\ErrorCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:36:43.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseViewModel.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\ViewModels\\ResponseViewModel.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\ViewModels\\ResponseViewModel.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\ViewModels\\ResponseViewModel.cs",
+              "RelativeToolTip": "ExaminationSystem\\ViewModels\\ResponseViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:34:02.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InstructorService.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Services\\Implementation\\InstructorService.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Services\\Implementation\\InstructorService.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Services\\Implementation\\InstructorService.cs",
+              "RelativeToolTip": "ExaminationSystem\\Services\\Implementation\\InstructorService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:14:26.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InstructorProfile.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorProfile.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorProfile.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorProfile.cs",
+              "RelativeToolTip": "ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:13:29.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseProfile.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\CourseDTOs\\CourseProfile.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\DTOs\\CourseDTOs\\CourseProfile.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\CourseDTOs\\CourseProfile.cs",
+              "RelativeToolTip": "ExaminationSystem\\DTOs\\CourseDTOs\\CourseProfile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:26:54.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "ExaminationSystem\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:17:44.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseReadDto.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\CourseDTOs\\CourseReadDto.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\DTOs\\CourseDTOs\\CourseReadDto.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\CourseDTOs\\CourseReadDto.cs",
+              "RelativeToolTip": "ExaminationSystem\\DTOs\\CourseDTOs\\CourseReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T03:55:11.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Services\\Implementation\\CourseService.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Services\\Implementation\\CourseService.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Services\\Implementation\\CourseService.cs",
+              "RelativeToolTip": "ExaminationSystem\\Services\\Implementation\\CourseService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:12:14.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "ExaminationSystem\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:48:03.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Models\\Course.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Models\\Course.cs",
+              "RelativeToolTip": "ExaminationSystem\\Models\\Course.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:03:59.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Program.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Program.cs",
+              "RelativeToolTip": "ExaminationSystem\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:30:21.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InstructorReadDto.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorReadDto.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorReadDto.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorReadDto.cs",
+              "RelativeToolTip": "ExaminationSystem\\DTOs\\InstructorDTOs\\InstructorReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:09:41.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseReadVm.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\ViewModels\\Course\\CourseReadVm.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\ViewModels\\Course\\CourseReadVm.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\ViewModels\\Course\\CourseReadVm.cs",
+              "RelativeToolTip": "ExaminationSystem\\ViewModels\\Course\\CourseReadVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:24:16.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Repositories\\Implementation\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "ExaminationSystem\\Repositories\\Implementation\\CourseRepository.cs",
+              "ToolTip": "D:\\Intensive Code Camps _ICC _ITI\\Advanced C#\\Day2\\ExaminationSystem_Demo\\ExaminationSystem\\Repositories\\Implementation\\CourseRepository.cs",
+              "RelativeToolTip": "ExaminationSystem\\Repositories\\Implementation\\CourseRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:56:16.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

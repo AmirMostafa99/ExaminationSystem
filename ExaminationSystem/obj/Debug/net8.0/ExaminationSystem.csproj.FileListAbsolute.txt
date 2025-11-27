@@ -1,0 +1,858 @@
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.staticwebassets.endpoints.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.AssemblyReference.cache
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\scopedcss\bundle\ExaminationSystem.styles.css
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.ExaminationSystem.Microsoft.AspNetCore.StaticWebAssets.props
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.ExaminationSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.pack.json
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\Examinat.B0221FF7.Up2Date
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Core.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Identity.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Humanizer.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.ClientModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Memory.Data.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Json.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\UpSkilling\JSB\JSB-Round4\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.staticwebassets.endpoints.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Core.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Identity.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Humanizer.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.ClientModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Memory.Data.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Json.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.AssemblyReference.cache
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\scopedcss\bundle\ExaminationSystem.styles.css
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.ExaminationSystem.Microsoft.AspNetCore.StaticWebAssets.props
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.ExaminationSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ExaminationSystem.props
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.pack.json
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\Examinat.B0221FF7.Up2Date
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\UpSkilling\JSB\JSB-Round4\Demo\Day2\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\appsettings.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.staticwebassets.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Core.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Azure.Identity.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Humanizer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.ClientModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Text.Json.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.AssemblyReference.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\scopedcss\bundle\ExaminationSystem.styles.css
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\Examinat.B0221FF7.Up2Date
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\appsettings.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.staticwebassets.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Azure.Core.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Azure.Identity.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Humanizer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.ClientModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Text.Json.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.AssemblyReference.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\scopedcss\bundle\ExaminationSystem.styles.css
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\Examinat.B0221FF7.Up2Date
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day1\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\appsettings.Development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\appsettings.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.staticwebassets.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.exe
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.deps.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.runtimeconfig.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Azure.Core.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Azure.Identity.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Humanizer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.ClientModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.CodeDom.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Text.Json.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.AssemblyReference.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfoInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.AssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cs
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\scopedcss\bundle\ExaminationSystem.styles.css
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.development.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\Examinat.B0221FF7.Up2Date
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\refint\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.pdb
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ExaminationSystem.genruntimeconfig.cache
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\obj\Debug\net8.0\ref\ExaminationSystem.dll
+D:\Intensive Code Camps _ICC _ITI\Advanced C#\Day2\ExaminationSystem_Demo\ExaminationSystem\bin\Debug\net8.0\AutoMapper.dll
